@@ -1,0 +1,6 @@
+{
+  "name": "TW-4 Target Closing Monitor",
+  "description": "Dashboard pivot dan monitoring pencapaian target closing Populasi TW-4 secara real-time dengan grafik interaktif dan unggah data CSV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
